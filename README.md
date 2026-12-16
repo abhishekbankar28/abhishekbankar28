@@ -10,11 +10,6 @@
     </a> - A deep learning model for toxicity classification in online comments.
   </li>
   <li>
-    <a href="https://github.com/abhishekbankar28/Health-AI-Diagnosis" target="_blank">
-      Health AI Diagnosis
-    </a> - An AI-powered diagnosis system for healthcare applications.
-  </li>
-  <li>
     <a href="https://github.com/abhishekbankar28/RetinaXAI" target="_blank">
       RetinaXAI
     </a> - Benchmarked DINOv2, CLIP, and ViT for retinal disease classification, evaluating generalization and explainability using Grad-CAM, HiResCAM, and expert lesion annotations.
