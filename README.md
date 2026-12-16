@@ -15,11 +15,6 @@
     </a> - An AI-powered diagnosis system for healthcare applications.
   </li>
   <li>
-    <a href="https://github.com/abhishekbankar28/Image-Captioning-using-CNN-and-LSTM" target="_blank">
-      Image Captioning using CNN and LSTM
-    </a> - A project that generates captions for images using CNN and LSTM models.
-  </li>
-  <li>
     <a href="https://github.com/abhishekbankar28/RetinaXAI" target="_blank">
       RetinaXAI
     </a> - Benchmarked DINOv2, CLIP, and ViT for retinal disease classification, evaluating generalization and explainability using Grad-CAM, HiResCAM, and expert lesion annotations.
