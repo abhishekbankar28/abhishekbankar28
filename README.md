@@ -14,6 +14,11 @@
       RetinaXAI
     </a> - Benchmarked DINOv2, CLIP, and ViT for retinal disease classification, evaluating generalization and explainability using Grad-CAM, HiResCAM, and expert lesion annotations.
   </li>
+  <li>
+    <a href="https://github.com/abhishekbankar28/Data-Analysis/tree/main/Project_2" target="_blank">
+      Data Analysis – Project 2
+    </a> - A data analysis project using Python and data analysis techniques.
+  </li>
 </ul>
 
 🌱 I’m currently learning **Machine Learning, Deep Learning, and AI Techniques**
